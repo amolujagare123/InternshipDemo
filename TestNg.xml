@@ -1,0 +1,24 @@
+<suite name="Project name">
+
+    <test name = "module 1">
+        <classes>
+            <class name= "TestNGDemo.demo.ClassOne"/>
+            <class name= "TestNGDemo.demo.ClassTwo"/>
+        </classes>
+    </test>
+
+    <test name = "module 2">
+        <classes>
+
+                <class name = "TestNGDemo.demo.ClassThree" />
+
+        </classes>
+
+    </test>
+
+
+
+
+
+
+</suite>

@@ -1,0 +1,24 @@
+<suite name="Project name">
+
+    <test name = "Job and Tutorials">
+        <classes>
+            <class name= "TestNGDemo.real.IndianJobSitesTest"/>
+            <class name= "TestNGDemo.real.TutorialSitesTest"/>
+        </classes>
+    </test>
+
+    <test name = "social media">
+        <classes>
+
+                <class name = "TestNGDemo.real.SocialMediaTest" />
+
+        </classes>
+
+    </test>
+
+
+
+
+
+
+</suite>
